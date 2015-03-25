@@ -17,7 +17,7 @@ The Admin and Run interfaces can be tested now that Obdi is installed.
 
 Only the 'admin' user can log into the Admin interface.
 Use a Web Browser to connect to the Admin interface at 'https://\<HOST_OR_IP\>/manager/admin'.
-The log-in screen should be shown so log in as the 'admin' user, with the password 'admin'.
+The log-in screen should be shown, so log in as the 'admin' user, with the password 'admin'.
 
 Create a user by clicking 'Add User', then filling in the fields, and don't forget to check the 'Enabled' box.
 
