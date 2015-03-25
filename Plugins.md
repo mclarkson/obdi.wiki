@@ -22,7 +22,7 @@ Plugin repository: https://github.com/mclarkson/obdi-core-repository.git
 Plugins that wrap around Salt Stack configuration management scripts.
 Plugin repository: https://github.com/mclarkson/obdi-salt-repository.git
 
-Additional post-installation instructions and documentation are kept with the plugins so will not be documented here.
+Additional post-installation instructions and documentation are kept with the plugins so will not be documented here. For some screen shots see the Blog page: http://blogger.smorg.co.uk/2015/01/obdi-in-pictures.html.
 
 ## Installing Plugins
 
