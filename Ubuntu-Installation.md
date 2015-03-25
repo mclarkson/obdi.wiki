@@ -29,4 +29,4 @@ There are a number of settings in `/etc/obdi/obdi.conf` and `/etc/obdi-worker/ob
 
 ## Next Steps
 Plugins will need to be installed to be able to do anything useful with Obdi.
-See the Plugins wiki page for information on installing plugins.
+See the [Plugins](https://github.com/mclarkson/obdi/wiki/Plugins) wiki page for information on installing plugins.
