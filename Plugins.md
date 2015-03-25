@@ -16,11 +16,17 @@ The Obdi author, Mark, has written some plugins using the procedure described in
 
 ### Obdi Core Plugins
 The Obdi job viewer is here. When a script is run it is called a Job, and has a Job ID and other information that can be viewed with this plugin.
+
 Plugin repository: https://github.com/mclarkson/obdi-core-repository.git
+
+Click the above link to visit the page and see the plugins.
 
 ### Salt Stack Plugins
 Plugins that wrap around Salt Stack configuration management scripts.
+
 Plugin repository: https://github.com/mclarkson/obdi-salt-repository.git
+
+Click the above link to visit the page and see the plugins.
 
 Additional post-installation instructions and documentation are kept with the plugins so will not be documented here. For some screen shots see the Blog page: http://blogger.smorg.co.uk/2015/01/obdi-in-pictures.html.
 
