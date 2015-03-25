@@ -26,7 +26,7 @@ Additional post-installation instructions and documentation are kept with the pl
 
 ## Installing Plugins
 
-Plugins are installed by using the Admin interface. Only the 'admin' user can log into the Admin interface.
+Plugins are installed using the Admin interface. Only the 'admin' user can log into the Admin interface.
 
 Once in the Admin interface, click on the 'Plugins' button, then 'Manage Repositories'. To add the 'Obdi Core Plugins' or the 'Salt Stack Plugins', paste the plugin repository http(s) URL into the 'Repository URL' Text Entry control.
 
